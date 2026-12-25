@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T06:13:03.850827+00:00",
+  "generatedAt": "2026-12-25T06:10:44.185186+00:00",
   "scope": "清单内苏州机构官网，仅检查列明页面；未查到不等于停运",
   "checks": [
     {
       "unit": "上海交通大学苏州人工智能研究院",
       "url": "https://szai.sjtu.edu.cn/?list/29=",
       "kind": "news",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     },
@@ -14,7 +14,7 @@
       "unit": "东南大学苏州校区",
       "url": "https://szxq.seu.edu.cn/24527/list.htm",
       "kind": "directory",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     },
@@ -22,15 +22,15 @@
       "unit": "中国人民大学苏州校区",
       "url": "https://sc.ruc.edu.cn/research/index.htm",
       "kind": "directory",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "error",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
+      "error": "Remote end closed connection without response"
     },
     {
       "unit": "中国科学技术大学苏州高等研究院",
       "url": "https://sz.ustc.edu.cn/kxyj_list/index.html",
       "kind": "directory",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     },
@@ -38,7 +38,7 @@
       "unit": "华北电力大学苏州研究院",
       "url": "https://szyjy.ncepu.edu.cn/xwdt/index.htm",
       "kind": "news",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     },
@@ -46,7 +46,7 @@
       "unit": "山东大学苏州研究院",
       "url": "https://suz.sdu.edu.cn/kxyj/kypt.htm",
       "kind": "directory",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     },
@@ -54,7 +54,7 @@
       "unit": "牛津大学高等研究院（苏州）",
       "url": "https://oscar.site.ox.ac.uk/home",
       "kind": "news",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     },
@@ -62,15 +62,15 @@
       "unit": "苏州大学独墅湖校区",
       "url": "https://sklrmp.suda.edu.cn/",
       "kind": "平台官网",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
-      "state": "ok",
-      "error": null
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
+      "state": "error",
+      "error": "The read operation timed out"
     },
     {
       "unit": "苏州工业园区新国大研究院",
       "url": "https://www.nusri.cn/news/nusrinews/",
       "kind": "news",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     },
@@ -78,7 +78,7 @@
       "unit": "苏州工业园区蒙纳士科学技术研究院",
       "url": "https://www.monash.edu/suzhou/news-and-events",
       "kind": "news",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "error",
       "error": "robots.txt 无法核实，稍后重试"
     },
@@ -86,7 +86,7 @@
       "unit": "西交利物浦大学",
       "url": "https://www.xjtlu.edu.cn/zh/research/research-institutes",
       "kind": "directory",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     },
@@ -94,7 +94,7 @@
       "unit": "西安交通大学苏州研究院",
       "url": "https://www.xjtusz.cn/xinwendongtai.html",
       "kind": "news",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00",
       "state": "ok",
       "error": null
     }
@@ -104,660 +104,658 @@
       "platformId": "33",
       "name": "江苏省儿童血液与肿瘤高校重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "34",
       "name": "纺织行业纺织材料阻燃整理重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "35",
       "name": "纺织行业丝绸功能材料与技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "36",
       "name": "放射医学与辐射防护国家重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "found_in_official_source",
-      "evidenceUrls": [
-        "https://sklrmp.suda.edu.cn/"
-      ],
-      "lastKnownActivityAt": "2026-12-18",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "status": "source_unavailable",
+      "evidenceUrls": [],
+      "lastKnownActivityAt": "2026-12-23",
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "37",
       "name": "工业废水重金属离子污染物深度处理及资源化利用 - 公共技术服务平台",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "38",
       "name": "纺织行业医疗健康用蚕丝制品重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "39",
       "name": "纺织行业智能纺织服装柔性器件重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "40",
       "name": "江苏省碳基功能材料与器件高技术研究重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "41",
       "name": "感染与免疫省高校重点实验室（苏州大学）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "42",
       "name": "环保功能吸附材料制备技术国家地方联合工程研究中心（江苏）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "43",
       "name": "机能评定与体能训练实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "44",
       "name": "基因组资源国际联合研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "45",
       "name": "江苏省纺织印染业节能减排与清洁生产工程中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "46",
       "name": "江苏省化工吸附分离新材料与环境治理工程研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "47",
       "name": "江苏省节能环保材料测试与技术服务中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "48",
       "name": "江苏省精准诊疗药物创制工程研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "49",
       "name": "江苏省泥鳅遗传与育种重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "50",
       "name": "江苏省水产动物营养重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "51",
       "name": "江苏省苏州丝绸技术服务中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "52",
       "name": "江苏省苏州医疗器械临床前研究与评价公共技术服务中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "54",
       "name": "江苏省先进功能高分子材料设计及应用重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "55",
       "name": "江苏省新型高分子功能材料工程研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "56",
       "name": "江苏省中小企业环保产业公共技术服务平台",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "57",
       "name": "江苏省重大脑疾病创新药物研发及转化重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-10-28",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "58",
       "name": "教育部“碳基功能材料与器件国际合作联合实验室”",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "59",
       "name": "老年病与免疫教育部重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-10-28",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "60",
       "name": "石油和化工行业导向生物医用功能的高分子材料设计与合成重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "61",
       "name": "石油和化工行业颗粒技术工程实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "62",
       "name": "石油和化工行业有机废水吸附治理及其资源化重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "63",
       "name": "丝绸工程省高校重点实验室（苏州大学）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "64",
       "name": "苏州市癌症分子遗传学重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "65",
       "name": "苏州市表界面智能材料重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "66",
       "name": "苏州市病原生物科学与抗感染医药重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "67",
       "name": "苏州市蚕丝生物技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "68",
       "name": "苏州市大分子设计与精密合成重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "69",
       "name": "苏州市电磁辐射防护重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "70",
       "name": "苏州市动物实验研究重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "71",
       "name": "苏州市儿科转化医学重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "72",
       "name": "苏州市防治高脂性疾病药物研究重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "73",
       "name": "苏州市功能纳米与软物质材料重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "74",
       "name": "苏州市环保吸附材料与技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "75",
       "name": "苏州市健康化学与分子诊断重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "76",
       "name": "苏州市健康人居科学及前沿技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "77",
       "name": "苏州市精准催化技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "78",
       "name": "苏州市抗肿瘤生物技术药物重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "79",
       "name": "苏州市粒子辐射效应及应用研究国际联合实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "80",
       "name": "苏州市绿色化工重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "81",
       "name": "苏州市纳米技术与生物医药重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "82",
       "name": "苏州市脑病诊疗国际联合实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "83",
       "name": "苏州市软物质材料与新能源重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "84",
       "name": "苏州市生物组织工程材料与技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "85",
       "name": "苏州市衰老与神经疾病重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "86",
       "name": "苏州市丝绸文物测试与复制保护技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "87",
       "name": "苏州市疼痛基础研究与临床治疗重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "88",
       "name": "苏州市系统生物医学重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "89",
       "name": "苏州市先进光子学材料重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "90",
       "name": "苏州市新型半导体光电材料与器件重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "91",
       "name": "苏州市血栓与血管性疾病重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "92",
       "name": "苏州市治疗性抗体及其关键技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "93",
       "name": "苏州市智能医学与装备重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "94",
       "name": "苏州市肿瘤放射生物学重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "95",
       "name": "苏州市肿瘤精准医学重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "96",
       "name": "苏州市肿瘤微环境病理学重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "97",
       "name": "苏州市资源分子精准转化重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "98",
       "name": "苏作技艺数智化技术江苏省文化和旅游重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "99",
       "name": "未来媒体与国际传播力建设大数据实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "100",
       "name": "现代丝绸国家工程实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "101",
       "name": "新型功能高分子材料国家地方联合工程研究中心 (江苏)",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "102",
       "name": "血液和血管疾病诊疗药物技术教育部工程中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "103",
       "name": "有机合成国家级重点实验室培育建设点苏州大学）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "104",
       "name": "智能环境与能源新材料国际联合研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "105",
       "name": "中国 - 葡萄牙文化遗产保护科学 \"一带一路\" 联合实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "106",
       "name": "重大慢性病预防与转化医学省高校重点实验室(苏州大学)",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "133",
@@ -768,7 +766,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "134",
@@ -779,7 +777,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "135",
@@ -790,7 +788,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "136",
@@ -801,7 +799,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "137",
@@ -812,7 +810,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "138",
@@ -823,7 +821,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "139",
@@ -832,7 +830,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "140",
@@ -841,7 +839,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "141",
@@ -850,7 +848,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "142",
@@ -859,7 +857,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "143",
@@ -868,7 +866,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "144",
@@ -877,7 +875,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "145",
@@ -888,7 +886,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "146",
@@ -897,7 +895,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "147",
@@ -908,7 +906,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "148",
@@ -917,7 +915,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "149",
@@ -928,7 +926,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "150",
@@ -939,7 +937,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "151",
@@ -950,7 +948,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "152",
@@ -961,7 +959,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "153",
@@ -970,7 +968,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "154",
@@ -979,7 +977,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "155",
@@ -988,7 +986,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "156",
@@ -999,7 +997,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "157",
@@ -1008,7 +1006,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "158",
@@ -1017,7 +1015,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "159",
@@ -1026,7 +1024,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "160",
@@ -1037,7 +1035,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "161",
@@ -1048,7 +1046,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": "2026-11-25",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "162",
@@ -1059,7 +1057,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "163",
@@ -1070,7 +1068,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": "2026-10-30",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "165",
@@ -1081,7 +1079,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "166",
@@ -1092,7 +1090,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "167",
@@ -1103,7 +1101,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "168",
@@ -1114,7 +1112,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "169",
@@ -1125,7 +1123,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "170",
@@ -1136,7 +1134,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "172",
@@ -1147,7 +1145,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "173",
@@ -1156,7 +1154,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "1",
@@ -1165,7 +1163,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "2",
@@ -1174,7 +1172,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "3",
@@ -1183,7 +1181,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "4",
@@ -1194,7 +1192,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "5",
@@ -1203,7 +1201,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "6",
@@ -1214,7 +1212,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "7",
@@ -1223,7 +1221,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "8",
@@ -1234,7 +1232,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "9",
@@ -1245,7 +1243,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "10",
@@ -1256,7 +1254,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "11",
@@ -1267,7 +1265,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "12",
@@ -1276,7 +1274,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "174",
@@ -1285,7 +1283,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "175",
@@ -1294,7 +1292,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "176",
@@ -1303,7 +1301,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "177",
@@ -1312,7 +1310,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "178",
@@ -1321,7 +1319,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "179",
@@ -1330,7 +1328,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "180",
@@ -1339,7 +1337,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "181",
@@ -1348,7 +1346,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "182",
@@ -1357,7 +1355,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "122",
@@ -1366,7 +1364,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "123",
@@ -1375,7 +1373,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "124",
@@ -1384,7 +1382,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "125",
@@ -1393,7 +1391,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "126",
@@ -1402,7 +1400,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "127",
@@ -1411,7 +1409,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "128",
@@ -1420,7 +1418,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "129",
@@ -1429,7 +1427,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "130",
@@ -1438,7 +1436,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "131",
@@ -1447,7 +1445,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "132",
@@ -1456,7 +1454,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "23",
@@ -1467,7 +1465,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "24",
@@ -1478,7 +1476,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "26",
@@ -1489,7 +1487,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "27",
@@ -1500,7 +1498,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "28",
@@ -1511,7 +1509,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "29",
@@ -1520,7 +1518,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "17",
@@ -1529,7 +1527,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "18",
@@ -1538,7 +1536,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "19",
@@ -1547,7 +1545,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "120",
@@ -1556,7 +1554,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "121",
@@ -1565,7 +1563,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "13",
@@ -1574,7 +1572,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "14",
@@ -1583,7 +1581,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "15",
@@ -1592,7 +1590,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "118",
@@ -1603,7 +1601,7 @@
         "https://www.nusri.cn/news/nusrinews/"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "119",
@@ -1612,7 +1610,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "20",
@@ -1621,7 +1619,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "21",
@@ -1630,7 +1628,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "22",
@@ -1639,7 +1637,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "112",
@@ -1648,7 +1646,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "113",
@@ -1657,7 +1655,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "114",
@@ -1666,7 +1664,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "115",
@@ -1675,7 +1673,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "116",
@@ -1684,7 +1682,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "117",
@@ -1693,7 +1691,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "107",
@@ -1702,7 +1700,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "108",
@@ -1711,7 +1709,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "109",
@@ -1720,7 +1718,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "110",
@@ -1729,7 +1727,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "16",
@@ -1738,7 +1736,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "30",
@@ -1747,7 +1745,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "31",
@@ -1756,7 +1754,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "32",
@@ -1765,7 +1763,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "171",
@@ -1776,7 +1774,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "approval-45d770dd4859803c",
@@ -1787,7 +1785,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L01",
@@ -1796,7 +1794,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L03",
@@ -1805,7 +1803,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L04",
@@ -1814,7 +1812,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L05",
@@ -1823,7 +1821,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L06",
@@ -1832,7 +1830,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L07",
@@ -1841,7 +1839,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L08",
@@ -1850,7 +1848,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L09",
@@ -1859,7 +1857,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L10",
@@ -1868,7 +1866,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L11",
@@ -1877,7 +1875,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L12",
@@ -1886,7 +1884,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L13",
@@ -1895,7 +1893,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L14",
@@ -1904,7 +1902,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L15",
@@ -1913,7 +1911,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L16",
@@ -1922,7 +1920,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L17",
@@ -1931,7 +1929,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L18",
@@ -1940,7 +1938,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L19",
@@ -1949,7 +1947,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L20",
@@ -1958,7 +1956,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L21",
@@ -1967,7 +1965,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L22",
@@ -1976,7 +1974,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L23",
@@ -1985,7 +1983,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L24",
@@ -1994,7 +1992,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L25",
@@ -2003,7 +2001,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L26",
@@ -2012,7 +2010,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L27",
@@ -2021,7 +2019,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L28",
@@ -2030,7 +2028,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L29",
@@ -2039,7 +2037,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L30",
@@ -2048,7 +2046,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L31",
@@ -2057,7 +2055,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L32",
@@ -2066,7 +2064,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L33",
@@ -2075,7 +2073,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L34",
@@ -2084,7 +2082,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L35",
@@ -2093,7 +2091,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L37",
@@ -2102,7 +2100,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L38",
@@ -2111,7 +2109,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L39",
@@ -2120,7 +2118,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L40",
@@ -2129,7 +2127,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L41",
@@ -2138,7 +2136,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L42",
@@ -2147,7 +2145,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L43",
@@ -2156,7 +2154,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L44",
@@ -2165,7 +2163,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L45",
@@ -2174,7 +2172,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L47",
@@ -2183,7 +2181,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L48",
@@ -2192,34 +2190,34 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L50",
       "name": "智能薄膜协同创新中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-07-28",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L51",
       "name": "AHG生物医学新技术研究院",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L52",
       "name": "具身智能创新技术联合实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L53",
@@ -2228,7 +2226,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L54",
@@ -2237,7 +2235,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L55",
@@ -2246,7 +2244,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-07-28",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "L56",
@@ -2255,7 +2253,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-07-28",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT002",
@@ -2264,7 +2262,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT005",
@@ -2273,7 +2271,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT006",
@@ -2282,7 +2280,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT007",
@@ -2291,7 +2289,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT008",
@@ -2300,7 +2298,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT009",
@@ -2309,7 +2307,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT017",
@@ -2318,7 +2316,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT018",
@@ -2327,7 +2325,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-04-08",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT020",
@@ -2336,7 +2334,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT021",
@@ -2345,7 +2343,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT023",
@@ -2354,7 +2352,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-04-08",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT024",
@@ -2363,7 +2361,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT026",
@@ -2372,7 +2370,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT027",
@@ -2381,7 +2379,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT028",
@@ -2390,7 +2388,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT029",
@@ -2399,7 +2397,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT036",
@@ -2410,7 +2408,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT038",
@@ -2419,7 +2417,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT039",
@@ -2428,7 +2426,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT041",
@@ -2437,7 +2435,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT042",
@@ -2446,7 +2444,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT043",
@@ -2455,7 +2453,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT044",
@@ -2464,7 +2462,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT045",
@@ -2473,7 +2471,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT046",
@@ -2482,7 +2480,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT047",
@@ -2491,7 +2489,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT048",
@@ -2500,7 +2498,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT049",
@@ -2509,7 +2507,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT050",
@@ -2518,7 +2516,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT082",
@@ -2527,7 +2525,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT083",
@@ -2536,7 +2534,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT084",
@@ -2545,7 +2543,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT085",
@@ -2556,7 +2554,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT087",
@@ -2565,7 +2563,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT089",
@@ -2574,387 +2572,385 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT090",
       "name": "“传播与社会治理研究”创新团队",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT091",
       "name": "东吴智库",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT092",
       "name": "中国文化翻译与传播研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT093",
       "name": "中国昆曲与戏曲研究中心 （培育）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT094",
       "name": "中国特色城镇化研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT095",
       "name": "体育社会科学研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT097",
       "name": "国家体育总局体育产业研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT098",
       "name": "国家纺织产业创新支撑平台",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT099",
       "name": "国际能源法研究中心（培育）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT100",
       "name": "地方政府与社会治理优秀创新团队",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT102",
       "name": "大运河文化带建设研究院苏州分院",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT106",
       "name": "智慧供应链创新团队",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT107",
       "name": "智能纳米环保新材料及检测技术国际联合研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT110",
       "name": "江苏体育产业协同创新中心（培育）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT111",
       "name": "江苏哲学社会科学协同创新研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT112",
       "name": "江苏学校美育研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT113",
       "name": "江苏当代作家研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT114",
       "name": "江苏现代金融研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT115",
       "name": "江苏省丝绸工程重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT116",
       "name": "江苏省中国特色社会主义理论体系研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT119",
       "name": "江苏省先进负碳技术重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT120",
       "name": "江苏省吴文化研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT121",
       "name": "江苏省感染与免疫重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT122",
       "name": "江苏省放射医学与防护重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "found_in_official_source",
-      "evidenceUrls": [
-        "https://sklrmp.suda.edu.cn/"
-      ],
+      "status": "source_unavailable",
+      "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT123",
       "name": "江苏省新型高分子功能材料工程实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT124",
       "name": "江苏省有机合成重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT126",
       "name": "江苏省水处理新材料与污水资源化工程实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT131",
       "name": "江苏省老年病预防与转化医学重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT136",
       "name": "江苏省铸牢中华民族共同体意识研究基地（苏州大学）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT138",
       "name": "江苏苏南治理现代化研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT143",
       "name": "红十字运动与慈善文化研究中心（培育）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT146",
       "name": "纺织行业天然染料重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT150",
       "name": "老挝——大湄公河次区域国家研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT152",
       "name": "苏南发展研究院（培育）",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT153",
       "name": "苏州基层党建研究所",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT154",
       "name": "苏州大学",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-11-06",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT155",
       "name": "苏州大学东吴体育智库",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT156",
       "name": "苏州大学体育科技与健康科普基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT157",
       "name": "苏州大学公法研究中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT158",
       "name": "苏州大学非物质文化遗产研究基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT160",
       "name": "辐射损伤与救治省高校重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT161",
       "name": "高校社科传播与应用基地",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT162",
@@ -2963,7 +2959,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT163",
@@ -2972,7 +2968,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT164",
@@ -2981,7 +2977,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT165",
@@ -2990,7 +2986,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT166",
@@ -2999,7 +2995,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT167",
@@ -3008,7 +3004,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT168",
@@ -3017,7 +3013,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT169",
@@ -3026,7 +3022,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT170",
@@ -3035,7 +3031,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT171",
@@ -3044,7 +3040,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT172",
@@ -3053,7 +3049,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT175",
@@ -3062,7 +3058,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT178",
@@ -3071,7 +3067,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT180",
@@ -3080,7 +3076,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT181",
@@ -3089,7 +3085,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT182",
@@ -3098,7 +3094,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT184",
@@ -3107,7 +3103,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT191",
@@ -3118,7 +3114,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT192",
@@ -3129,7 +3125,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT194",
@@ -3138,7 +3134,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT200",
@@ -3147,7 +3143,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT205",
@@ -3156,7 +3152,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT206",
@@ -3165,7 +3161,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT207",
@@ -3174,16 +3170,16 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT220",
       "name": "苏州市建筑与城市环境重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT247",
@@ -3192,7 +3188,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT263",
@@ -3201,7 +3197,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT264",
@@ -3210,7 +3206,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT265",
@@ -3219,7 +3215,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT269",
@@ -3228,7 +3224,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT270",
@@ -3237,7 +3233,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT272",
@@ -3246,7 +3242,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT273",
@@ -3255,7 +3251,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT274",
@@ -3264,7 +3260,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT275",
@@ -3273,7 +3269,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT277",
@@ -3282,7 +3278,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT278",
@@ -3291,7 +3287,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT282",
@@ -3300,7 +3296,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT283",
@@ -3309,7 +3305,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT284",
@@ -3318,7 +3314,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT285",
@@ -3327,7 +3323,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT286",
@@ -3336,7 +3332,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT287",
@@ -3345,7 +3341,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT288",
@@ -3354,7 +3350,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT289",
@@ -3363,7 +3359,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT298",
@@ -3372,7 +3368,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT306",
@@ -3381,7 +3377,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT308",
@@ -3390,7 +3386,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT309",
@@ -3399,7 +3395,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT310",
@@ -3408,7 +3404,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT311",
@@ -3417,7 +3413,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT312",
@@ -3426,7 +3422,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT313",
@@ -3435,7 +3431,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT314",
@@ -3444,7 +3440,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT315",
@@ -3453,7 +3449,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT316",
@@ -3462,7 +3458,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT317",
@@ -3471,7 +3467,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-11-13",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT319",
@@ -3480,7 +3476,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT320",
@@ -3489,7 +3485,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT321",
@@ -3498,7 +3494,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT322",
@@ -3507,7 +3503,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT323",
@@ -3516,7 +3512,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT325",
@@ -3525,7 +3521,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT326",
@@ -3534,7 +3530,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT327",
@@ -3543,7 +3539,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT328",
@@ -3552,7 +3548,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT329",
@@ -3561,7 +3557,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT330",
@@ -3570,7 +3566,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT331",
@@ -3579,7 +3575,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT332",
@@ -3588,7 +3584,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT333",
@@ -3597,7 +3593,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT334",
@@ -3606,7 +3602,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT335",
@@ -3615,7 +3611,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT336",
@@ -3624,7 +3620,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT338",
@@ -3633,7 +3629,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT339",
@@ -3642,7 +3638,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT340",
@@ -3653,7 +3649,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT344",
@@ -3662,7 +3658,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT345",
@@ -3671,7 +3667,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT346",
@@ -3680,7 +3676,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT349",
@@ -3689,7 +3685,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT350",
@@ -3698,7 +3694,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT351",
@@ -3707,7 +3703,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT352",
@@ -3718,7 +3714,7 @@
         "https://sz.ustc.edu.cn/kxyj_list/index.html"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT355",
@@ -3727,7 +3723,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT357",
@@ -3736,7 +3732,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT358",
@@ -3745,7 +3741,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT359",
@@ -3754,7 +3750,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT360",
@@ -3763,7 +3759,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT361",
@@ -3772,7 +3768,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT362",
@@ -3781,7 +3777,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT363",
@@ -3790,7 +3786,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT364",
@@ -3799,7 +3795,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT365",
@@ -3808,7 +3804,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT366",
@@ -3817,7 +3813,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT367",
@@ -3826,7 +3822,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT368",
@@ -3835,7 +3831,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT369",
@@ -3844,7 +3840,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT371",
@@ -3853,7 +3849,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT372",
@@ -3862,7 +3858,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT373",
@@ -3871,7 +3867,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT374",
@@ -3880,7 +3876,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT375",
@@ -3889,7 +3885,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT376",
@@ -3898,7 +3894,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT378",
@@ -3907,7 +3903,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT379",
@@ -3916,7 +3912,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT380",
@@ -3925,7 +3921,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT381",
@@ -3934,7 +3930,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT382",
@@ -3943,7 +3939,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT383",
@@ -3952,7 +3948,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT384",
@@ -3961,7 +3957,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT385",
@@ -3970,7 +3966,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT393",
@@ -3979,7 +3975,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT395",
@@ -3988,7 +3984,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT396",
@@ -3997,7 +3993,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT397",
@@ -4006,7 +4002,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT398",
@@ -4015,7 +4011,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT405",
@@ -4026,7 +4022,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT409",
@@ -4035,7 +4031,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT410",
@@ -4044,7 +4040,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT411",
@@ -4055,7 +4051,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT412",
@@ -4066,7 +4062,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT413",
@@ -4077,7 +4073,7 @@
         "https://suz.sdu.edu.cn/kxyj/kypt.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT415",
@@ -4086,7 +4082,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT418",
@@ -4095,7 +4091,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT419",
@@ -4104,7 +4100,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT420",
@@ -4113,16 +4109,16 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT423",
       "name": "儿童药物临床转化与产业创新中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT426",
@@ -4131,7 +4127,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT427",
@@ -4140,7 +4136,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT428",
@@ -4149,7 +4145,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT430",
@@ -4158,7 +4154,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT431",
@@ -4167,7 +4163,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT432",
@@ -4176,7 +4172,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT433",
@@ -4185,7 +4181,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT436",
@@ -4196,7 +4192,7 @@
         "https://www.nusri.cn/news/nusrinews/"
       ],
       "lastKnownActivityAt": "2026-10-14",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT438",
@@ -4205,7 +4201,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT439",
@@ -4214,7 +4210,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT440",
@@ -4223,7 +4219,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT441",
@@ -4232,7 +4228,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT442",
@@ -4241,7 +4237,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT443",
@@ -4250,7 +4246,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT444",
@@ -4259,7 +4255,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT445",
@@ -4268,7 +4264,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT446",
@@ -4277,7 +4273,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT447",
@@ -4286,7 +4282,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT448",
@@ -4295,7 +4291,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT449",
@@ -4304,7 +4300,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT450",
@@ -4313,7 +4309,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT451",
@@ -4324,7 +4320,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT452",
@@ -4333,7 +4329,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT453",
@@ -4342,7 +4338,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT454",
@@ -4351,7 +4347,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT455",
@@ -4360,7 +4356,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT456",
@@ -4369,7 +4365,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT457",
@@ -4380,7 +4376,7 @@
         "https://www.xjtlu.edu.cn/zh/research/research-institutes"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT458",
@@ -4389,7 +4385,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT459",
@@ -4398,7 +4394,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT460",
@@ -4407,7 +4403,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT463",
@@ -4416,7 +4412,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT464",
@@ -4425,7 +4421,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT465",
@@ -4434,7 +4430,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT466",
@@ -4443,7 +4439,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT468",
@@ -4452,7 +4448,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT469",
@@ -4461,7 +4457,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT470",
@@ -4470,7 +4466,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT471",
@@ -4481,7 +4477,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT472",
@@ -4492,7 +4488,7 @@
         "https://szxq.seu.edu.cn/24527/list.htm"
       ],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT475",
@@ -4501,7 +4497,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT476",
@@ -4510,7 +4506,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT477",
@@ -4519,7 +4515,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT478",
@@ -4528,7 +4524,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT479",
@@ -4537,7 +4533,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT480",
@@ -4546,7 +4542,7 @@
       "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT484",
@@ -4555,7 +4551,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT486",
@@ -4564,7 +4560,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT487",
@@ -4573,7 +4569,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT488",
@@ -4582,7 +4578,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT489",
@@ -4591,7 +4587,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT491",
@@ -4600,7 +4596,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT492",
@@ -4609,7 +4605,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT493",
@@ -4618,7 +4614,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT494",
@@ -4627,7 +4623,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT495",
@@ -4636,7 +4632,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT509",
@@ -4645,7 +4641,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT510",
@@ -4654,7 +4650,7 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT511",
@@ -4663,7 +4659,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "PT513",
@@ -4672,7 +4668,7 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "S1dd10de419",
@@ -4681,52 +4677,52 @@
       "status": "not_found_in_checked_pages",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "V01",
       "name": "苏州大学分析测试中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-07-20",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "V02",
       "name": "现代丝绸国家工程实验室评价检测中心",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-07-20",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "V03",
       "name": "苏州大学功能纳米与软物质研究院",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-07-20",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "V04",
       "name": "苏州市废旧锂电资源化利用重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-07-29",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "V05",
       "name": "纳米光电材料省高校重点实验室",
       "university": "苏州大学独墅湖校区",
-      "status": "not_found_in_checked_pages",
+      "status": "source_unavailable",
       "evidenceUrls": [],
       "lastKnownActivityAt": "2026-07-29",
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     },
     {
       "platformId": "V06",
@@ -4735,45 +4731,10 @@
       "status": "no_verified_local_source",
       "evidenceUrls": [],
       "lastKnownActivityAt": null,
-      "checkedAt": "2026-12-24T06:13:03.850827+00:00"
+      "checkedAt": "2026-12-25T06:10:44.185186+00:00"
     }
   ],
   "candidates": [
-    {
-      "name": "苏州东南动漫公共技术服务平台",
-      "university": "东南大学苏州校区",
-      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276173/page.htm",
-      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
-      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
-    },
-    {
-      "name": "苏州市高频高功率器件与集成技术研究中心",
-      "university": "东南大学苏州校区",
-      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276168/page.htm",
-      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
-      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
-    },
-    {
-      "name": "苏州市儿童发展与学习科学媒体技术实验室",
-      "university": "东南大学苏州校区",
-      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276155/page.htm",
-      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
-      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
-    },
-    {
-      "name": "苏州市电气设备与自动化重点实验室",
-      "university": "东南大学苏州校区",
-      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276148/page.htm",
-      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
-      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
-    },
-    {
-      "name": "苏州市无线网络与信息安全重点实验室",
-      "university": "东南大学苏州校区",
-      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276134/page.htm",
-      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
-      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
-    },
     {
       "name": "退行性疾病药物研究平台",
       "university": "西交利物浦大学",
@@ -4863,6 +4824,41 @@
       "university": "西交利物浦大学",
       "url": "https://www.xjtlu.edu.cn/zh/professional-services/huaxin-advanced-semiconductor-collaborative-research-institute",
       "directoryUrl": "https://www.xjtlu.edu.cn/zh/research/research-institutes",
+      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
+    },
+    {
+      "name": "苏州东南动漫公共技术服务平台",
+      "university": "东南大学苏州校区",
+      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276173/page.htm",
+      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
+      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
+    },
+    {
+      "name": "苏州市高频高功率器件与集成技术研究中心",
+      "university": "东南大学苏州校区",
+      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276168/page.htm",
+      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
+      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
+    },
+    {
+      "name": "苏州市儿童发展与学习科学媒体技术实验室",
+      "university": "东南大学苏州校区",
+      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276155/page.htm",
+      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
+      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
+    },
+    {
+      "name": "苏州市电气设备与自动化重点实验室",
+      "university": "东南大学苏州校区",
+      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276148/page.htm",
+      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
+      "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
+    },
+    {
+      "name": "苏州市无线网络与信息安全重点实验室",
+      "university": "东南大学苏州校区",
+      "url": "https://szxq.seu.edu.cn/2019/0604/c24527a276134/page.htm",
+      "directoryUrl": "https://szxq.seu.edu.cn/24527/list.htm",
       "reason": "学校目录中新发现；缺少完整正式认定与最新运行依据，待核实"
     },
     {
