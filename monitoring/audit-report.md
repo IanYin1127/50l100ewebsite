@@ -1,6 +1,6 @@
 # 苏州机构平台核查报告
 
-核查时间：2026-12-25T06:10:44.185186+00:00
+核查时间：2026-12-26T05:59:37.769680+00:00
 
 清单内苏州机构官网，仅检查列明页面；未查到不等于停运
 
@@ -17,7 +17,7 @@
 | 华北电力大学苏州研究院 | ok | https://szyjy.ncepu.edu.cn/xwdt/index.htm |
 | 山东大学苏州研究院 | ok | https://suz.sdu.edu.cn/kxyj/kypt.htm |
 | 牛津大学高等研究院（苏州） | ok | https://oscar.site.ox.ac.uk/home |
-| 苏州大学独墅湖校区 | error：The read operation timed out | https://sklrmp.suda.edu.cn/ |
+| 苏州大学独墅湖校区 | ok | https://sklrmp.suda.edu.cn/ |
 | 苏州工业园区新国大研究院 | ok | https://www.nusri.cn/news/nusrinews/ |
 | 苏州工业园区蒙纳士科学技术研究院 | error：robots.txt 无法核实，稍后重试 | https://www.monash.edu/suzhou/news-and-events |
 | 西交利物浦大学 | ok | https://www.xjtlu.edu.cn/zh/research/research-institutes |
@@ -64,7 +64,7 @@
 
 ## 本轮逐条对照结果
 
-本轮自动来源访问受限：154个；官方页面查到平台名称：53个；未在本轮列明页面找到：180个；尚缺已确认本地机构来源：116个
+未在本轮列明页面找到：303个；官方页面查到平台名称：55个；本轮自动来源访问受限：29个；尚缺已确认本地机构来源：116个
 
 其中“未在本轮页面找到”仅限列明的目录／新闻页面，不代表全面搜索无结果，也不是长期停运结论。历史静态目录中发现的平台应继续核查近期运行情况。
 
